@@ -6,9 +6,11 @@
 <title>Účetní pro e-shop: platební brány, dobírky, OSS | Kateřina Boniatti</title>
 <meta name="description" content="Online účetní pro e-shopy z celé ČR. Propojení se Shoptetem a Shopify, platební brány Comgate, GoPay, Shoptet Pay, dobírky, párování plateb a OSS.">
 <link rel="canonical" href="https://ucetnikatka.cz/ucetni-pro-eshop/">
-<meta name="robots" content="index, follow">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#faf7f2">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="cs_CZ">
 <meta property="og:site_name" content="Kateřina Boniatti – online účetní">
@@ -30,16 +32,22 @@
       "url": "https://ucetnikatka.cz/",
       "email": "ucetni@ucetnikatka.cz",
       "image": "https://ucetnikatka.cz/assets/katka.jpg",
-      "logo": "https://ucetnikatka.cz/favicon.svg",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://ucetnikatka.cz/assets/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
       "identifier": {
         "@type": "PropertyValue",
         "propertyID": "IČO",
         "value": "24554448"
       },
       "founder": {
-        "@type": "Person",
-        "name": "Kateřina Boniatti",
-        "jobTitle": "Účetní"
+        "@id": "https://ucetnikatka.cz/#katka"
+      },
+      "employee": {
+        "@id": "https://ucetnikatka.cz/#katka"
       },
       "address": {
         "@type": "PostalAddress",
@@ -63,7 +71,69 @@
       ]
     },
     {
+      "@type": "Person",
+      "@id": "https://ucetnikatka.cz/#katka",
+      "name": "Kateřina Boniatti",
+      "honorificPrefix": "Bc.",
+      "jobTitle": "Účetní",
+      "url": "https://ucetnikatka.cz/#omne-b",
+      "email": "ucetni@ucetnikatka.cz",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://ucetnikatka.cz/assets/katka.jpg",
+        "width": 900,
+        "height": 900
+      },
+      "worksFor": {
+        "@id": "https://ucetnikatka.cz/#firma"
+      },
+      "knowsAbout": [
+        "Vedení účetnictví",
+        "Účetnictví e-shopů",
+        "DPH",
+        "OSS",
+        "Digitalizace a automatizace účetnictví",
+        "Párování plateb",
+        "ABRA",
+        "Odoo",
+        "wflow",
+        "Digitoo"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ucetnikatka.cz/#web",
+      "url": "https://ucetnikatka.cz/",
+      "name": "ucetnikatka.cz",
+      "alternateName": "Kateřina Boniatti – online účetní",
+      "inLanguage": "cs",
+      "publisher": {
+        "@id": "https://ucetnikatka.cz/#firma"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://ucetnikatka.cz/ucetni-pro-eshop/#stranka",
+      "url": "https://ucetnikatka.cz/ucetni-pro-eshop/",
+      "name": "Účetní pro e-shop: platební brány, dobírky, OSS | Kateřina Boniatti",
+      "description": "Online účetní pro e-shopy z celé ČR. Propojení se Shoptetem a Shopify, platební brány Comgate, GoPay, Shoptet Pay, dobírky, párování plateb a OSS.",
+      "inLanguage": "cs",
+      "isPartOf": {
+        "@id": "https://ucetnikatka.cz/#web"
+      },
+      "about": {
+        "@id": "https://ucetnikatka.cz/ucetni-pro-eshop/#sluzba"
+      },
+      "mainEntity": {
+        "@id": "https://ucetnikatka.cz/ucetni-pro-eshop/#sluzba"
+      },
+      "breadcrumb": {
+        "@id": "https://ucetnikatka.cz/ucetni-pro-eshop/#drobecky"
+      }
+    },
+    {
       "@type": "Service",
+      "@id": "https://ucetnikatka.cz/ucetni-pro-eshop/#sluzba",
       "name": "Účetnictví pro e-shopy",
       "serviceType": "Účetnictví pro e-shopy",
       "provider": {
@@ -73,10 +143,19 @@
         "@type": "Country",
         "name": "Česká republika"
       },
-      "url": "https://ucetnikatka.cz/ucetni-pro-eshop/"
+      "url": "https://ucetnikatka.cz/ucetni-pro-eshop/",
+      "description": "Online účetní pro e-shopy z celé ČR. Propojení se Shoptetem a Shopify, platební brány Comgate, GoPay, Shoptet Pay, dobírky, párování plateb a OSS.",
+      "mainEntityOfPage": {
+        "@id": "https://ucetnikatka.cz/ucetni-pro-eshop/#stranka"
+      }
     },
     {
       "@type": "FAQPage",
+      "@id": "https://ucetnikatka.cz/ucetni-pro-eshop/#dotazy",
+      "inLanguage": "cs",
+      "isPartOf": {
+        "@id": "https://ucetnikatka.cz/ucetni-pro-eshop/#stranka"
+      },
       "mainEntity": [
         {
           "@type": "Question",
@@ -122,6 +201,7 @@
     },
     {
       "@type": "BreadcrumbList",
+      "@id": "https://ucetnikatka.cz/ucetni-pro-eshop/#drobecky",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -188,10 +268,10 @@
           </div>
         </div>
 
-        <div class="m-sec" style="padding:56px 56px; background:#efe6db; display:flex; flex-direction:column; gap:36px">
+        <section class="m-sec" style="padding:56px 56px; background:#efe6db; display:flex; flex-direction:column; gap:36px" aria-labelledby="sekce-1-nadpis">
           <div class="rv" style="display:flex; flex-direction:column; gap:14px">
             <span style="font-size:13px; font-weight:700; letter-spacing:0.14em; color:#5e4232"><span>CO PRO <span style="white-space:nowrap">E-SHOPY</span> DĚLÁM</span></span>
-            <h2 class="m-h2" style="margin:0; font-size:40px; line-height:1.1; letter-spacing:-0.02em"><span>Účetnictví, které drží krok <span style="color:#8a5f43">s vaším <span style="white-space:nowrap">e-shopem</span></span></span></h2>
+            <h2 id="sekce-1-nadpis" class="m-h2" style="margin:0; font-size:40px; line-height:1.1; letter-spacing:-0.02em"><span>Účetnictví, které drží krok <span style="color:#8a5f43">s vaším <span style="white-space:nowrap">e-shopem</span></span></span></h2>
           </div>
           <div class="m-one m-tab2" style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:20px">
               <div class="rv" style="transition-delay:0ms; background:#ffffff; border:1px solid #e6ddd2; border-radius:24px; padding:28px 26px; display:flex; flex-direction:column; gap:10px">
@@ -219,13 +299,13 @@
                 <p style="margin:0; font-size:15px; line-height:1.6; color:#625850"><span><span style="white-space:nowrap">E-shopy</span> mají často několik bankovních účtů podle platebních bran a prodávají v různých měnách. Všechny účty i měny přehledně vedu v jednom účetnictví.</span></p>
               </div>
           </div>
-        </div>
+        </section>
 
-        <div class="m-sec" id="dotazy-b" style="padding:64px 56px; background:#ffffff; border-top:1px solid #e6ddd2; border-bottom:1px solid #e6ddd2">
+        <section class="m-sec" id="dotazy-b" style="padding:64px 56px; background:#ffffff; border-top:1px solid #e6ddd2; border-bottom:1px solid #e6ddd2" aria-labelledby="dotazy-nadpis">
           <div class="m-stack" style="display:grid; grid-template-columns:0.8fr 1.2fr; gap:56px; align-items:start">
             <div class="rv" style="display:flex; flex-direction:column; gap:14px">
               <span style="font-size:13px; font-weight:700; letter-spacing:0.14em; color:#5e4232">ČASTÉ DOTAZY</span>
-              <h2 class="m-h2" style="margin:0; font-size:40px; line-height:1.1; letter-spacing:-0.02em"><span>Na co se <span style="white-space:nowrap">e-shopaři</span> <span style="color:#8a5f43">nejčastěji ptají</span></span></h2>
+              <h2 id="dotazy-nadpis" class="m-h2" style="margin:0; font-size:40px; line-height:1.1; letter-spacing:-0.02em"><span>Na co se <span style="white-space:nowrap">e-shopaři</span> <span style="color:#8a5f43">nejčastěji ptají</span></span></h2>
             </div>
             <div style="display:flex; flex-direction:column; gap:12px">
               <details class="rv" style="transition-delay:0ms; background:#ffffff; border:1px solid #e6ddd2; border-radius:18px; padding:20px 24px">
@@ -250,18 +330,18 @@
               </details>
             </div>
           </div>
-        </div>
+        </section>
 
-        <div class="m-sec" style="padding:64px 56px">
+        <section class="m-sec" style="padding:64px 56px" aria-labelledby="sekce-3-nadpis">
           <div class="rv m-stack m-card" style="background:#faf7f2; border:1px solid #dcc6ad; border-radius:28px; padding:44px 48px; display:grid; grid-template-columns:1.2fr 0.8fr; gap:36px; align-items:center">
             <div style="display:flex; flex-direction:column; gap:14px">
               <span style="font-size:13px; font-weight:700; letter-spacing:0.14em; color:#5e4232"><span>CENA PRO <span style="white-space:nowrap">E-SHOPY</span></span></span>
-              <h2 class="m-h2" style="margin:0; font-size:36px; line-height:1.15; letter-spacing:-0.02em"><span>Kolik stojí <span style="color:#8a5f43">účetnictví pro <span style="white-space:nowrap">e-shop</span></span></span></h2>
+              <h2 id="sekce-3-nadpis" class="m-h2" style="margin:0; font-size:36px; line-height:1.15; letter-spacing:-0.02em"><span>Kolik stojí <span style="color:#8a5f43">účetnictví pro <span style="white-space:nowrap">e-shop</span></span></span></h2>
               <p style="margin:0; font-size:17px; line-height:1.65; color:#625850">Cena se odvíjí od počtu přijatých dokladů a míry automatizace vystavených dokladů. Roli hraje i počet platebních bran, dobírek a bankovních účtů. Na první online konzultaci zdarma vše projdeme a pošlu vám konkrétní nabídku.</p>
             </div>
             <a class="hv-rose" href="../#kontakt-b" style="justify-self:start; display:inline-flex; justify-content:center; background:#dcc6ad; color:#2a2522; font-size:16px; font-weight:600; padding:16px 30px; border-radius:999px">Domluvit konzultaci zdarma</a>
           </div>
-        </div>
+        </section>
 </main>
 
         <footer class="m-footer" style="padding:28px 56px 36px; display:flex; align-items:center; justify-content:space-between; gap:24px; font-size:14px; color:#625850; border-top:1px solid #e6ddd2">

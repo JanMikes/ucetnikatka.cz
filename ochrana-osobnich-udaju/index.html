@@ -8,7 +8,9 @@
 <link rel="canonical" href="https://ucetnikatka.cz/ochrana-osobnich-udaju/">
 <meta name="robots" content="noindex, follow">
 <meta name="theme-color" content="#faf7f2">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="cs_CZ">
 <meta property="og:site_name" content="Kateřina Boniatti – online účetní">
@@ -30,16 +32,22 @@
       "url": "https://ucetnikatka.cz/",
       "email": "ucetni@ucetnikatka.cz",
       "image": "https://ucetnikatka.cz/assets/katka.jpg",
-      "logo": "https://ucetnikatka.cz/favicon.svg",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://ucetnikatka.cz/assets/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
       "identifier": {
         "@type": "PropertyValue",
         "propertyID": "IČO",
         "value": "24554448"
       },
       "founder": {
-        "@type": "Person",
-        "name": "Kateřina Boniatti",
-        "jobTitle": "Účetní"
+        "@id": "https://ucetnikatka.cz/#katka"
+      },
+      "employee": {
+        "@id": "https://ucetnikatka.cz/#katka"
       },
       "address": {
         "@type": "PostalAddress",
@@ -63,10 +71,59 @@
       ]
     },
     {
+      "@type": "Person",
+      "@id": "https://ucetnikatka.cz/#katka",
+      "name": "Kateřina Boniatti",
+      "honorificPrefix": "Bc.",
+      "jobTitle": "Účetní",
+      "url": "https://ucetnikatka.cz/#omne-b",
+      "email": "ucetni@ucetnikatka.cz",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://ucetnikatka.cz/assets/katka.jpg",
+        "width": 900,
+        "height": 900
+      },
+      "worksFor": {
+        "@id": "https://ucetnikatka.cz/#firma"
+      },
+      "knowsAbout": [
+        "Vedení účetnictví",
+        "Účetnictví e-shopů",
+        "DPH",
+        "OSS",
+        "Digitalizace a automatizace účetnictví",
+        "Párování plateb",
+        "ABRA",
+        "Odoo",
+        "wflow",
+        "Digitoo"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ucetnikatka.cz/#web",
+      "url": "https://ucetnikatka.cz/",
+      "name": "ucetnikatka.cz",
+      "alternateName": "Kateřina Boniatti – online účetní",
+      "inLanguage": "cs",
+      "publisher": {
+        "@id": "https://ucetnikatka.cz/#firma"
+      }
+    },
+    {
       "@type": "WebPage",
-      "name": "Zásady ochrany osobních údajů",
+      "@id": "https://ucetnikatka.cz/ochrana-osobnich-udaju/#stranka",
       "url": "https://ucetnikatka.cz/ochrana-osobnich-udaju/",
-      "inLanguage": "cs"
+      "name": "Zásady ochrany osobních údajů | Kateřina Boniatti",
+      "description": "Jak online účetní Kateřina Boniatti nakládá s osobními údaji z kontaktního formuláře a e-mailu.",
+      "inLanguage": "cs",
+      "isPartOf": {
+        "@id": "https://ucetnikatka.cz/#web"
+      },
+      "about": {
+        "@id": "https://ucetnikatka.cz/#firma"
+      }
     }
   ]
 }

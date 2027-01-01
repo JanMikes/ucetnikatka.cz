@@ -6,9 +6,11 @@
 <title>Online účetní pro firmy a e-shopy | Kateřina Boniatti</title>
 <meta name="description" content="Kompletní vedení účetnictví pro malé a středně velké firmy a e-shopy z celé ČR. Moderně, online a lidsky. První online konzultace zdarma.">
 <link rel="canonical" href="https://ucetnikatka.cz/">
-<meta name="robots" content="index, follow">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#faf7f2">
+<link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="cs_CZ">
 <meta property="og:site_name" content="Kateřina Boniatti – online účetní">
@@ -30,16 +32,22 @@
       "url": "https://ucetnikatka.cz/",
       "email": "ucetni@ucetnikatka.cz",
       "image": "https://ucetnikatka.cz/assets/katka.jpg",
-      "logo": "https://ucetnikatka.cz/favicon.svg",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://ucetnikatka.cz/assets/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
       "identifier": {
         "@type": "PropertyValue",
         "propertyID": "IČO",
         "value": "24554448"
       },
       "founder": {
-        "@type": "Person",
-        "name": "Kateřina Boniatti",
-        "jobTitle": "Účetní"
+        "@id": "https://ucetnikatka.cz/#katka"
+      },
+      "employee": {
+        "@id": "https://ucetnikatka.cz/#katka"
       },
       "address": {
         "@type": "PostalAddress",
@@ -60,6 +68,252 @@
         "OSS",
         "Účetnictví e-shopů",
         "Párování plateb"
+      ],
+      "mainEntityOfPage": {
+        "@id": "https://ucetnikatka.cz/#stranka"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Služby a ceník",
+        "itemListElement": [
+          {
+            "@type": "OfferCatalog",
+            "name": "Ceník vedení účetnictví pro firmy",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "@id": "https://ucetnikatka.cz/#balicek-zakladni",
+                "name": "Základní",
+                "url": "https://ucetnikatka.cz/#cenik-b",
+                "description": "Pro menší firmy, které chtějí mít účetnictví v pořádku. Do 50 přijatých dokladů měsíčně.",
+                "priceSpecification": {
+                  "@type": "UnitPriceSpecification",
+                  "minPrice": 5000,
+                  "priceCurrency": "CZK",
+                  "unitCode": "MON",
+                  "unitText": "měsíčně"
+                },
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Vedení účetnictví – balíček Základní",
+                  "serviceType": "Vedení účetnictví",
+                  "description": "Vedení účetnictví; DPH, kontrolní a souhrnné hlášení 1× měsíčně; Roční závěrka a DPPO; Nastavení oběhu a vytěžování dokladů.",
+                  "provider": {
+                    "@id": "https://ucetnikatka.cz/#firma"
+                  },
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Česká republika"
+                  }
+                }
+              },
+              {
+                "@type": "Offer",
+                "@id": "https://ucetnikatka.cz/#balicek-rozsireny",
+                "name": "Rozšířený",
+                "url": "https://ucetnikatka.cz/#cenik-b",
+                "description": "Pro firmy, které chtějí mít všechno vyřešené na jednom místě. 50 až 150 přijatých dokladů měsíčně.",
+                "priceSpecification": {
+                  "@type": "UnitPriceSpecification",
+                  "minPrice": 8000,
+                  "priceCurrency": "CZK",
+                  "unitCode": "MON",
+                  "unitText": "měsíčně"
+                },
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Vedení účetnictví – balíček Rozšířený",
+                  "serviceType": "Vedení účetnictví",
+                  "description": "Vše ze Základního a k tomu: Zastupování na úřadech; Přiznání v režimu OSS; 2 hodiny konzultací měsíčně; Pravidelné online schůzky jednou za čtvrtletí.",
+                  "provider": {
+                    "@id": "https://ucetnikatka.cz/#firma"
+                  },
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Česká republika"
+                  }
+                }
+              },
+              {
+                "@type": "Offer",
+                "@id": "https://ucetnikatka.cz/#balicek-kompletni",
+                "name": "Kompletní",
+                "url": "https://ucetnikatka.cz/#cenik-b",
+                "description": "Pro rostoucí firmy, které chtějí mít více přehledu. Více než 150 přijatých dokladů měsíčně.",
+                "priceSpecification": {
+                  "@type": "UnitPriceSpecification",
+                  "minPrice": 12000,
+                  "priceCurrency": "CZK",
+                  "unitCode": "MON",
+                  "unitText": "měsíčně"
+                },
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Vedení účetnictví – balíček Kompletní",
+                  "serviceType": "Vedení účetnictví",
+                  "description": "Vše z Rozšířeného a k tomu: Měsíční reporting podle vašich potřeb; Podklady pro banku, například k úvěru nebo leasingu; Online schůzka každý měsíc.",
+                  "provider": {
+                    "@id": "https://ucetnikatka.cz/#firma"
+                  },
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Česká republika"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Kompletní účetní služby",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Vedení účetnictví",
+                  "provider": {
+                    "@id": "https://ucetnikatka.cz/#firma"
+                  },
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Česká republika"
+                  }
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Digitalizace a automatizace účetnictví",
+                  "provider": {
+                    "@id": "https://ucetnikatka.cz/#firma"
+                  },
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Česká republika"
+                  }
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Roční účetní závěrka",
+                  "provider": {
+                    "@id": "https://ucetnikatka.cz/#firma"
+                  },
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Česká republika"
+                  }
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "DPH, kontrolní a souhrnné hlášení",
+                  "provider": {
+                    "@id": "https://ucetnikatka.cz/#firma"
+                  },
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Česká republika"
+                  }
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Přiznání v režimu OSS",
+                  "provider": {
+                    "@id": "https://ucetnikatka.cz/#firma"
+                  },
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Česká republika"
+                  }
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Zastupování na úřadech",
+                  "provider": {
+                    "@id": "https://ucetnikatka.cz/#firma"
+                  },
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Česká republika"
+                  }
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Konzultace",
+                  "provider": {
+                    "@id": "https://ucetnikatka.cz/#firma"
+                  },
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Česká republika"
+                  }
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "@id": "https://ucetnikatka.cz/ucetni-pro-eshop/#sluzba",
+                  "name": "Účetnictví pro e-shopy",
+                  "url": "https://ucetnikatka.cz/ucetni-pro-eshop/",
+                  "provider": {
+                    "@id": "https://ucetnikatka.cz/#firma"
+                  },
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Česká republika"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ucetnikatka.cz/#katka",
+      "name": "Kateřina Boniatti",
+      "honorificPrefix": "Bc.",
+      "jobTitle": "Účetní",
+      "url": "https://ucetnikatka.cz/#omne-b",
+      "email": "ucetni@ucetnikatka.cz",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://ucetnikatka.cz/assets/katka.jpg",
+        "width": 900,
+        "height": 900
+      },
+      "worksFor": {
+        "@id": "https://ucetnikatka.cz/#firma"
+      },
+      "knowsAbout": [
+        "Vedení účetnictví",
+        "Účetnictví e-shopů",
+        "DPH",
+        "OSS",
+        "Digitalizace a automatizace účetnictví",
+        "Párování plateb",
+        "ABRA",
+        "Odoo",
+        "wflow",
+        "Digitoo"
       ]
     },
     {
@@ -67,7 +321,32 @@
       "@id": "https://ucetnikatka.cz/#web",
       "url": "https://ucetnikatka.cz/",
       "name": "ucetnikatka.cz",
-      "inLanguage": "cs"
+      "alternateName": "Kateřina Boniatti – online účetní",
+      "inLanguage": "cs",
+      "publisher": {
+        "@id": "https://ucetnikatka.cz/#firma"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://ucetnikatka.cz/#stranka",
+      "url": "https://ucetnikatka.cz/",
+      "name": "Online účetní pro firmy a e-shopy | Kateřina Boniatti",
+      "description": "Kompletní vedení účetnictví pro malé a středně velké firmy a e-shopy z celé ČR. Moderně, online a lidsky. První online konzultace zdarma.",
+      "inLanguage": "cs",
+      "isPartOf": {
+        "@id": "https://ucetnikatka.cz/#web"
+      },
+      "about": {
+        "@id": "https://ucetnikatka.cz/#firma"
+      },
+      "mainEntity": {
+        "@id": "https://ucetnikatka.cz/#firma"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://ucetnikatka.cz/assets/katka.jpg"
+      }
     }
   ]
 }
@@ -115,7 +394,7 @@
             <div class="rv" style="transition-delay:0ms; display:flex; gap:10px; flex-wrap:wrap">
               <a class="hv-green" href="#kontakt-b" style="display:inline-flex; align-items:center; gap:10px; background:#e3e9df; color:#3f4a3a; font-size:15px; font-weight:600; padding:11px 20px; border-radius:999px"><span aria-hidden="true" style="width:10px; height:10px; border-radius:50%; background:#6f8f63; display:inline-block"></span>Aktuálně přijímám nové klienty<span aria-hidden="true" style="font-weight:700">→</span></a>
             </div>
-            <h1 class="m-h1 rv" style="transition-delay:120ms; margin:0; font-size:64px; line-height:1.04; letter-spacing:-0.02em; color:#2a2522"><span style="display:block; font-family:'DM Sans', system-ui, sans-serif; font-size:15px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:#5e4232; margin-bottom:18px"><span>Online účetní pro firmy a <span style="white-space:nowrap">e-shopy</span> z celé ČR</span></span>Účetní, která<br /><span class="h1-l2" style="white-space:nowrap">nežije <span style="color:#8a5f43">v šanonech</span></span></h1>
+            <h1 class="m-h1 rv" style="transition-delay:120ms; margin:0; font-size:64px; line-height:1.04; letter-spacing:-0.02em; color:#2a2522"><span style="display:block; font-family:'DM Sans', system-ui, sans-serif; font-size:15px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:#5e4232; margin-bottom:18px"><span>Online účetní pro firmy a <span style="white-space:nowrap">e-shopy</span> z celé ČR</span></span> Účetní, která <br /><span class="h1-l2" style="white-space:nowrap">nežije <span style="color:#8a5f43">v šanonech</span></span></h1>
             <p class="rv" style="transition-delay:240ms; margin:0; font-size:18px; line-height:1.65; color:#625850; max-width:52ch; text-wrap:pretty"><span>Vedu kompletní účetnictví pro malé a středně velké firmy a <span style="white-space:nowrap">e-shopy</span>. Pracuji s moderními účetními nástroji, doklady mi dodáváte online. Komunikovat můžeme online i po telefonu, jak vám to vyhovuje.</span></p>
             <ul class="rv" style="transition-delay:360ms; list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:12px">
               <li style="display:flex; gap:14px; align-items:center; font-size:16px; font-weight:500"><span aria-hidden="true" style="width:28px; height:28px; border-radius:50%; background:#efe6db; color:#8a5f43; display:inline-flex; align-items:center; justify-content:center; font-size:14px; font-weight:700">✓</span>Termíny a úřady hlídám já</li>
@@ -139,11 +418,11 @@
           </div>
         </div>
 
-        <div class="m-sec" id="sluzby-b" style="padding:64px 56px; background:#ffffff; border-top:1px solid #e6ddd2; border-bottom:1px solid #e6ddd2">
+        <section class="m-sec" id="sluzby-b" style="padding:64px 56px; background:#ffffff; border-top:1px solid #e6ddd2; border-bottom:1px solid #e6ddd2" aria-labelledby="sluzby-nadpis">
           <div class="m-stack" style="display:grid; grid-template-columns:0.9fr 1.1fr; gap:56px; align-items:start">
             <div class="rv" style="display:flex; flex-direction:column; gap:16px">
               <span style="font-size:13px; font-weight:700; letter-spacing:0.14em; color:#8a5f43">SLUŽBY</span>
-              <h2 class="m-h2" style="margin:0; font-size:44px; line-height:1.1; letter-spacing:-0.02em">Kompletní účetní služby <span style="color:#8a5f43">pro vaši firmu</span></h2>
+              <h2 id="sluzby-nadpis" class="m-h2" style="margin:0; font-size:44px; line-height:1.1; letter-spacing:-0.02em">Kompletní účetní služby <span style="color:#8a5f43">pro vaši firmu</span></h2>
               <p style="margin:0; font-size:17px; line-height:1.65; color:#625850; max-width:44ch">Převezmu účetnictví od dokladů až po roční závěrku, abyste se mohli věnovat podnikání. Neustále se učím. Sleduji nové nástroje a trendy v účetnictví a postupy přizpůsobím tomu, co vaše firma opravdu potřebuje.</p>
             </div>
             <ul class="m-one m-tab2" style="list-style:none; margin:0; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:14px">
@@ -157,23 +436,23 @@
               <li class="rv" style="transition-delay:630ms; background:#faf7f2; border-radius:18px; padding:20px 22px; display:flex; gap:12px; align-items:center; font-size:16px; font-weight:500"><span aria-hidden="true" style="color:#8a5f43; font-weight:700">✓</span><span>Účetnictví <span style="white-space:nowrap">e-shopů</span></span></li>
             </ul>
           </div>
-        </div>
+        </section>
 
-        <div class="m-sec" id="eshopy-b" style="padding:56px 56px; background:#efe6db">
+        <section class="m-sec" id="eshopy-b" style="padding:56px 56px; background:#efe6db" aria-labelledby="eshopy-nadpis">
           <div class="rv m-stack" style="display:grid; grid-template-columns:1.1fr 0.9fr; gap:48px; align-items:center">
             <div style="display:flex; flex-direction:column; gap:16px">
               <span style="font-size:13px; font-weight:700; letter-spacing:0.14em; color:#5e4232"><span style="white-space:nowrap">E-SHOPY</span></span>
-              <h2 class="m-h2" style="margin:0; font-size:44px; line-height:1.1; letter-spacing:-0.02em"><span><span style="white-space:nowrap">E-shopy</span> jsou</span> <span style="color:#8a5f43">moje specialita</span></h2>
+              <h2 id="eshopy-nadpis" class="m-h2" style="margin:0; font-size:44px; line-height:1.1; letter-spacing:-0.02em"><span><span style="white-space:nowrap">E-shopy</span> jsou</span> <span style="color:#8a5f43">moje specialita</span></h2>
               <p style="margin:0; font-size:17px; line-height:1.65; color:#625850; max-width:52ch"><span>S <span style="white-space:nowrap">e-shopy</span> mám dlouholeté zkušenosti. Účetnictví propojíme s vaším <span style="white-space:nowrap">e-shopem</span>, platebními branami i bankou přes API a nastavím automatické párování plateb s fakturami. Méně ruční práce a méně chyb.</span></p>
             </div>
             <a class="hv-cream" href="ucetni-pro-eshop/" style="justify-self:start; display:inline-flex; align-items:center; gap:10px; background:#ffffff; border:1.5px solid #dcc6ad; color:#2a2522; font-size:16px; font-weight:600; padding:16px 28px; border-radius:999px"><span>Účetnictví pro <span style="white-space:nowrap">e-shopy</span></span> <span aria-hidden="true">→</span></a>
           </div>
-        </div>
+        </section>
 
-        <div class="m-stack m-sec" id="omne-b" style="display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:center; padding:64px 56px">
+        <section class="m-stack m-sec" id="omne-b" style="display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:center; padding:64px 56px" aria-labelledby="omne-nadpis">
           <div class="rv" style="display:flex; flex-direction:column; gap:20px">
             <span style="font-size:13px; font-weight:700; letter-spacing:0.14em; color:#8a5f43">O MNĚ</span>
-            <h2 class="m-h2" style="margin:0; font-size:40px; line-height:1.1; letter-spacing:-0.02em">Účetnictví dělám ráda. <span style="color:#8a5f43">Fakt</span></h2>
+            <h2 id="omne-nadpis" class="m-h2" style="margin:0; font-size:40px; line-height:1.1; letter-spacing:-0.02em">Účetnictví dělám ráda. <span style="color:#8a5f43">Fakt</span></h2>
             <p style="margin:0; font-size:17px; line-height:1.7; color:#625850">Jako externí účetní se starám o firmy z celé České republiky, které chtějí mít účetnictví v pořádku a jednu účetní, na kterou se mohou spolehnout. S klienty se setkávám online v dohodnutých intervalech. Na schůzkách společně probíráme aktuální problémy, hospodaření firmy a to, co nás čeká, například blížící se termíny nebo změny v legislativě.</p>
             <p style="margin:0; font-size:17px; line-height:1.7; color:#625850">Klient je pro mě partner, a proto musí spolupráce sedět nejen v číslech, ale i lidsky.</p>
             <p style="margin:0; font-size:17px; line-height:1.7; color:#625850">Účetnictví vedu v programech ABRA a Odoo a doklady vytěžuji například přes wflow nebo Digitoo. Nástrojů k vytěžování dokladů je dnes celá řada. Pokud už máte něco zaběhnutého, nebráním se jiným programům.</p>
@@ -183,12 +462,12 @@
             <p class="m-quote" style="margin:0; font-family:'Newsreader', Georgia, serif; font-size:30px; line-height:1.3; font-weight:400; color:#2a2522">Nemusíte rozumět účetnictví. Od toho jsem tady já. Ráda vám problematiku vysvětlím tak, aby dávala smysl.</p>
             <span style="font-size:14px; font-weight:600; color:#5e4232">Kateřina Boniatti</span>
           </div>
-        </div>
+        </section>
 
-        <div class="m-stack m-sec" id="spoluprace-b" style="padding:64px 56px; display:grid; grid-template-columns:0.9fr 1.1fr; gap:56px; align-items:start">
+        <section class="m-stack m-sec" id="spoluprace-b" style="padding:64px 56px; display:grid; grid-template-columns:0.9fr 1.1fr; gap:56px; align-items:start" aria-labelledby="spoluprace-nadpis">
           <div class="m-unstick rv" style="display:flex; flex-direction:column; gap:16px; position:sticky; top:32px">
             <span style="font-size:13px; font-weight:700; letter-spacing:0.14em; color:#8a5f43">SPOLUPRÁCE</span>
-            <h2 class="m-h2" style="margin:0; font-size:44px; line-height:1.1; letter-spacing:-0.02em">Jak to bude vypadat, když <span style="color:#8a5f43">přejdete ke mně?</span></h2>
+            <h2 id="spoluprace-nadpis" class="m-h2" style="margin:0; font-size:44px; line-height:1.1; letter-spacing:-0.02em">Jak to bude vypadat, když <span style="color:#8a5f43">přejdete ke mně?</span></h2>
             <p style="margin:0; font-size:17px; line-height:1.65; color:#625850; max-width:40ch">Začínáme nezávazně. Cenu nastavíme až podle skutečné práce, abyste věděli, za co platíte.</p>
           </div>
           <div style="position:relative">
@@ -224,13 +503,13 @@
                 </li>
             </ol>
           </div>
-        </div>
+        </section>
 
         
-          <div class="m-sec" id="cenik-b" style="padding:64px 56px; background:#ffffff; border-top:1px solid #e6ddd2; border-bottom:1px solid #e6ddd2; display:flex; flex-direction:column; gap:52px">
+          <section class="m-sec" id="cenik-b" style="padding:64px 56px; background:#ffffff; border-top:1px solid #e6ddd2; border-bottom:1px solid #e6ddd2; display:flex; flex-direction:column; gap:52px" aria-labelledby="cenik-nadpis">
             <div class="rv" style="display:flex; flex-direction:column; gap:14px; align-items:center; text-align:center">
               <span style="font-size:13px; font-weight:700; letter-spacing:0.14em; color:#8a5f43">CENÍK</span>
-              <h2 class="m-h2" style="margin:0; font-size:44px; letter-spacing:-0.02em">Ceník vedení účetnictví <span style="color:#8a5f43">pro firmy</span></h2>
+              <h2 id="cenik-nadpis" class="m-h2" style="margin:0; font-size:44px; letter-spacing:-0.02em">Ceník vedení účetnictví <span style="color:#8a5f43">pro firmy</span></h2>
               <p style="margin:0; font-size:17px; line-height:1.6; color:#625850; max-width:60ch">Každá spolupráce začíná online schůzkou zdarma a tříměsíčním zkušebním obdobím. Počty dokladů v balíčcích se týkají přijatých faktur a účtenek. Uvedené ceny jsou orientační, konečná cena se odvíjí od individuálních potřeb každého klienta.</p>
             </div>
             <div class="m-one" style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:24px; max-width:1140px; width:100%; margin:0 auto">
@@ -284,18 +563,18 @@
               </div>
               <a class="hv-rose" href="#kontakt-b" data-balicek="E-shop" style="justify-self:start; display:inline-flex; justify-content:center; background:#dcc6ad; color:#2a2522; font-size:15px; font-weight:600; padding:15px 26px; border-radius:999px">Domluvit konzultaci zdarma</a>
             </div>
-          </div>
+          </section>
         
         
 
-        <div class="m-sec" id="kontakt-b" style="padding:64px 56px">
+        <section class="m-sec" id="kontakt-b" style="padding:64px 56px" aria-labelledby="kontakt-nadpis">
           <div class="m-stack m-card" style="background:#efe6db; border-radius:36px; padding:64px 56px; display:grid; grid-template-columns:0.95fr 1.05fr; gap:56px">
             <div class="rv" style="display:flex; flex-direction:column; gap:24px">
-              <h2 class="m-h2" style="margin:0; font-size:52px; line-height:1.05; letter-spacing:-0.02em">Pojďme se<br /><span style="color:#8a5f43">domluvit</span></h2>
+              <h2 id="kontakt-nadpis" class="m-h2" style="margin:0; font-size:52px; line-height:1.05; letter-spacing:-0.02em">Pojďme se <br /><span style="color:#8a5f43">domluvit</span></h2>
               <p style="margin:0; font-size:17px; line-height:1.65; color:#625850; max-width:38ch"><span>Stále přijímám nové klienty a ráda poznám i vaši firmu. Napište mi několik vět o své firmě a vyberte si, jestli se vám mám ozvat <span style="white-space:nowrap">e-mailem</span>, nebo zavolat, případně si můžeme domluvit online schůzku. Společně pak vymyslíme, co pro vás dává smysl.</span></p>
               <div style="display:flex; flex-direction:column; gap:16px; border-top:1px solid #d9c7b3; padding-top:24px">
                 <a class="m-tap" href="mailto:ucetni@ucetnikatka.cz" style="font-size:20px; font-weight:600; color:#2a2522; align-self:flex-start">ucetni@ucetnikatka.cz</a>
-                <span style="font-size:15px; line-height:1.6; color:#625850">Bc. Kateřina Boniatti<br />Lískovecká 2091<br /><span style="white-space:nowrap">738 01 Frýdek-Místek</span><br />IČO 24554448</span>
+                <address style="font-style:normal; font-size:15px; line-height:1.6; color:#625850">Bc. Kateřina Boniatti<br />Lískovecká 2091<br /><span style="white-space:nowrap">738 01 Frýdek-Místek</span><br />IČO 24554448</address>
               </div>
             </div>
             <form id="poptavka" class="rv" method="POST" action="https://formspree.io/f/xzegaaar" style="transition-delay:180ms; background:#ffffff; border-radius:24px; padding:36px; display:flex; flex-direction:column; gap:14px; box-shadow:0 12px 32px rgba(110, 80, 55, 0.08)">
@@ -335,7 +614,7 @@
               <span style="font-size:13px; line-height:1.5; color:#625850">Údaje z formuláře použiji jen k odpovědi na vaši poptávku. Podrobnosti najdete v <a href="ochrana-osobnich-udaju/" style="color:#5e4232; text-decoration:underline">zásadách ochrany osobních údajů</a>.</span>
             </form>
           </div>
-        </div>
+        </section>
 
         </main>
         <footer class="m-footer" style="padding:28px 56px 36px; display:flex; align-items:center; justify-content:space-between; gap:24px; font-size:14px; color:#625850; border-top:1px solid #e6ddd2">

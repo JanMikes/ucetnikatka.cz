@@ -1,0 +1,26 @@
+# Po každém nasazení oznámí vyhledávačům (Seznam, Bing a další) adresy ze sitemap.xml.
+name: IndexNow
+on:
+  page_build:
+  workflow_dispatch:
+permissions: {}
+jobs:
+  ping:
+    if: github.event_name == 'workflow_dispatch' || github.event.build.status == 'built'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Submit sitemap URLs
+        env:
+          SITE: https://ucetnikatka.cz
+          KEY: 1d121bdd6c96adb800338c133d492fe3
+        run: |
+          if [ "$(curl -s -m 20 "$SITE/$KEY.txt")" != "$KEY" ]; then
+            echo "::notice::Web zatím neběží přes HTTPS, IndexNow přeskočen."
+            exit 0
+          fi
+          curl -sSf -m 20 "$SITE/sitemap.xml" | grep -o '<loc>[^<]*' | sed 's/<loc>//' \
+            | jq -Rn --arg key "$KEY" '{host: "ucetnikatka.cz", key: $key, urlList: [inputs]}' > body.json
+          cat body.json
+          curl -sS --fail-with-body -m 30 -X POST https://api.indexnow.org/indexnow \
+            -H 'Content-Type: application/json; charset=utf-8' --data @body.json
