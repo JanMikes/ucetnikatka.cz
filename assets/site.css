@@ -62,7 +62,11 @@
     .m-header .m-menu[open] .m-burger span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
     .m-header .m-menu[open] .m-burger span:nth-child(2) { opacity: 0; }
     .m-header .m-menu[open] .m-burger span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+    .m-header .m-burger span { pointer-events: none; }
     .m-header .m-menu[open] .m-menu-panel { display: flex; }
+    /* otevřené menu: hlavička s křížkem drží nahoře, dlouhé menu se posouvá samo v sobě */
+    .m-header:has(.m-menu[open]) { position: sticky; top: 0; z-index: 50; }
+    .m-header .m-menu-panel { max-height: calc(100vh - 76px); max-height: calc(100dvh - 76px); overflow-y: auto; overscroll-behavior: contain; }
     .m-header .m-menu-panel { position: absolute; left: 0; right: 0; top: 100%; z-index: 50; flex-direction: column; background: #faf7f2; border-bottom: 1px solid #e6ddd2; box-shadow: 0 16px 32px rgba(110, 80, 55, 0.12); padding: 4px 20px 22px; }
     .m-header .m-menu-panel a { font-size: 18px !important; font-weight: 500; color: #2a2522; padding: 14px 2px !important; border-bottom: 1px solid #e6ddd2; }
     .m-header .m-menu-panel a.m-menu-cta { margin-top: 18px; border: 0; border-radius: 999px; background: #dcc6ad; text-align: center; font-weight: 600; font-size: 16px !important; padding: 15px 20px !important; }

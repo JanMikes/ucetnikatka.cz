@@ -10,9 +10,21 @@
     document.querySelectorAll('.rv, .tl-line').forEach(function (el) { io.observe(el); });
   }
 
-  document.addEventListener('click', function (e) {
-    document.querySelectorAll('details.m-menu[open]').forEach(function (d) {
-      if (!d.contains(e.target) || e.target.closest('.m-menu-panel a')) d.removeAttribute('open');
+  // mobilní menu: křížek, odkaz v menu, klepnutí mimo (pointerdown, iOS mimo odkazy neposílá click) a Esc
+  document.querySelectorAll('details.m-menu').forEach(function (d) {
+    var burger = d.querySelector('summary');
+    burger.addEventListener('click', function (e) {
+      e.preventDefault();
+      d.open = !d.open;
+    });
+    d.addEventListener('click', function (e) {
+      if (e.target.closest('.m-menu-panel a')) d.open = false;
+    });
+    document.addEventListener('pointerdown', function (e) {
+      if (d.open && !d.contains(e.target)) d.open = false;
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && d.open) { d.open = false; burger.focus(); }
     });
   });
 
